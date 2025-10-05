@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Word Counter</string>
+    <string name="hint_enter_text">Enter text here</string>
+    <string name="spinner_prompt">Select metric</string>
+    <string name="btn_count">Count</string>
+    <string name="warning_empty">Please enter some text</string>
+    <string name="result_initial">Result: –</string>
+    <string name="result_format">Result: %1$d</string>
+    <string name="metric_sentences">Sentences</string>
+    <string name="metric_words">Words</string>
+    <string name="metric_chars">Chars</string>
+    <string name="metric_numbers">Numbers</string>
+</resources>
